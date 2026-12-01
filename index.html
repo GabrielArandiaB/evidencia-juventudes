@@ -261,13 +261,13 @@ footer img{height:54px;width:auto}
 <div class="tri"></div>
 <footer class="band"><div class="wrap">
   <img src="assets/logo-oscuro.svg" alt="Dirección Plurinacional de la Juventud">
-  <div>Dirección General Plurinacional de la Juventud · Ministerio de la Presidencia<br>Prototipo con estudios reales revisados a mano el <span id="upd"></span>. Indicadores: <a href="https://mauforonda.github.io/juventudes/">Observatorio de la Juventud</a>.</div>
+  <div>Dirección General Plurinacional de la Juventud · Ministerio de la Presidencia<br>Prototipo con estudios reales revisados a mano el <span id="upd"></span>. Indicadores: <a href="https://gabrielarandiab.github.io/juventudes/">Observatorio de la Juventud</a>.</div>
 </div></footer>
 
 <script>
 {
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const OBS='https://mauforonda.github.io/juventudes/';
+const OBS='https://gabrielarandiab.github.io/juventudes/';
 const MES=['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'];
 const fecha=iso=>{const [y,m,d]=iso.split('-');return `${+d} de ${MES[m-1]} de ${y}`};
 const num=(v,u)=>(u==='%'?String(v).replace('.',',')+'%':`${v} ${u}`);
